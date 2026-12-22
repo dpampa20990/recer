@@ -135,7 +135,8 @@ img{
     gap: 16px;
 }
 
-.hotel-card-link {
+a.hotel-card-link,
+a.hotel-card-link:visited {
     display: block;
     text-decoration: none;
     color: inherit;

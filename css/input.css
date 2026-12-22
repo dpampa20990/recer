@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-prussian-blue: #0F1E3D;
+  --color-soft-linen: #F5F1E8;
+  --color-burnt-peach: #E07A5F;
+  --color-muted-teal: #81B29A;
+  --color-carbon-black: #1A1A1A;
+  --color-border-light: #E8E0D0;
+  --color-almost-white: #FEFEFE;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  --radius-card: 1rem;
+  --shadow-card: 0 8px 30px rgb(15 30 61 / 0.08);
+}
+
+@layer components {
+  
+  .servicio {
+    @apply flex items-center gap-2 rounded-card border border-border-light bg-almost-white px-3 py-3 text-sm;
+  }
+
+  .campo {
+    @apply mt-1 w-full rounded-xl border border-border-light bg-soft-linen px-3 py-2.5 text-sm outline-none focus:border-muted-teal;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
